@@ -1,0 +1,16 @@
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\bin\Debug\Mailer.exe
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\bin\Debug\Mailer.pdb
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\bin\Debug\Mailer.Core.dll
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\bin\Debug\FileCryptor.dll
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\bin\Debug\PdfSharp.dll
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\bin\Debug\Mailer.Core.pdb
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\obj\x86\Debug\Mailer.Wpf.csproj.AssemblyReference.cache
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\obj\x86\Debug\MainWindow.baml
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\obj\x86\Debug\MainWindow.g.cs
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\obj\x86\Debug\App.g.cs
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\obj\x86\Debug\Mailer_MarkupCompile.cache
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\obj\x86\Debug\Mailer.g.resources
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\obj\x86\Debug\Mailer.Wpf.csproj.CoreCompileInputs.cache
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\obj\x86\Debug\Mailer.Wpf.csproj.CopyComplete
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\obj\x86\Debug\Mailer.exe
+C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Wpf\obj\x86\Debug\Mailer.pdb

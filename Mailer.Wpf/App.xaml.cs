@@ -1,0 +1,1 @@
+namespace Mailer.Wpf { public partial class App : System.Windows.Application {} }
