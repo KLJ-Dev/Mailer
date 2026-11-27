@@ -1,9 +1,3 @@
-# Mailer — Minimal WPF
-
-.NET Framework 4.0 / Windows. Visual Studio에서 Mailer.sln을 열고 Mailer.Wpf를 시작 프로젝트로 지정합니다.
-
-기존 메일서버 설정을 좌측에 통합: 보내는 이메일, 서버 구분(naver/gmail/kakao/daum/hanmail/직접입력), SSL/TLS, 포트, SMTP 서버명, 아이디, 비밀번호. 기본 서버명은 원본 엔진의 값이며 현재 서비스 지원 여부를 검증하지 않았습니다. SSL은 기존 CDO 경로, TLS는 기존 SmtpClient STARTTLS 경로를 사용합니다. 설정을 실제 엔진에 전달하기 위해 선택적 생성자를 추가했고 기존 기본 생성자 및 SendMail 시그니처는 유지했습니다. 직접입력 서버는 IMAP 주소를 임의 유추하지 않고 SMTP만 사용합니다. 등록된 서버의 SSL 경로는 기존 IMAP 저장 시도를 유지합니다. 전송 결과는 엔진 반환값만 표시합니다. 비밀번호와 원본 결과 XML은 화면에 출력하지 않습니다. Windows 빌드 및 실제 발송 미검증. MSI 전환 제외.
-
 # 🌊 Mailer
 
 **Gmail, 네이버 메일 등 다양한 이메일 SMTP 서버에 연결하여 메일을 발송하는 C# 기반 라이브러리입니다.**
