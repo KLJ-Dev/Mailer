@@ -7,3 +7,11 @@ C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Core\obj\Debug\Mailer.Cor
 C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Core\obj\Debug\Mailer.Core.csproj.CopyComplete
 C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Core\obj\Debug\Mailer.Core.dll
 C:\Users\gudtk\Desktop\Mailer_Result_Wpf\Mailer\Mailer.Core\obj\Debug\Mailer.Core.pdb
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Core\bin\Debug\Mailer.Core.dll
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Core\bin\Debug\Mailer.Core.pdb
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Core\bin\Debug\FileCryptor.dll
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Core\bin\Debug\PdfSharp.dll
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Core\obj\Debug\Mailer.Core.csproj.CoreCompileInputs.cache
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Core\obj\Debug\Mailer.Core.csproj.CopyComplete
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Core\obj\Debug\Mailer.Core.dll
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Core\obj\Debug\Mailer.Core.pdb

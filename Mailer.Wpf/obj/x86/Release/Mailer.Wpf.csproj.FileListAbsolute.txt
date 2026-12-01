@@ -1,0 +1,13 @@
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\bin\Release\Mailer.exe
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\bin\Release\Mailer.Core.dll
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\bin\Release\FileCryptor.dll
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\bin\Release\PdfSharp.dll
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\obj\x86\Release\Mailer.Wpf.csproj.AssemblyReference.cache
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\obj\x86\Release\MainWindow.baml
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\obj\x86\Release\MainWindow.g.cs
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\obj\x86\Release\App.g.cs
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\obj\x86\Release\Mailer_MarkupCompile.cache
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\obj\x86\Release\Mailer.g.resources
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\obj\x86\Release\Mailer.Wpf.csproj.CoreCompileInputs.cache
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\obj\x86\Release\Mailer.Wpf.csproj.CopyComplete
+C:\Users\gudtk\Desktop\이직\포트폴리오\Portfolio\Osis\Osis.Mailer\Mailer.Wpf\obj\x86\Release\Mailer.exe

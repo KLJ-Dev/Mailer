@@ -1,14 +1,10 @@
 ﻿using System;
 using System.Collections;
 using System.IO;
-using System.Xml;
-using System.Web;
-using System.Text;
-using System.Data;
-using System.Collections.Generic;
 using System.Net;
 using System.Net.Sockets;
-//using 
+using System.Text;
+using System.Xml;
 
 namespace Mailer
 {
